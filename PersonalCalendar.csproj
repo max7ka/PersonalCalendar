@@ -1,0 +1,37 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Images\00.jpg" />
+    <Resource Include="Images\01.jpg" />
+    <Resource Include="Images\02.jpg" />
+    <Resource Include="Images\03.jpg" />
+    <Resource Include="Images\04.jpg" />
+    <Resource Include="Images\05.jpg" />
+    <Resource Include="Images\06.jpg" />
+    <Resource Include="Images\07.jpg" />
+    <Resource Include="Images\08.jpg" />
+    <Resource Include="Images\09.jpg" />
+    <Resource Include="Images\10.jpg" />
+    <Resource Include="Images\11.jpg" />
+    <Resource Include="Images\12.jpg" />
+    <Resource Include="Images\13.jpg" />
+    <Resource Include="Images\14.jpg" />
+    <Resource Include="Images\15.jpg" />
+    <Resource Include="Images\16.jpg" />
+    <Resource Include="Images\17.jpg" />
+    <Resource Include="Images\18.jpg" />
+    <Resource Include="Images\19.jpg" />
+    <Resource Include="Images\20.jpg" />
+    <Resource Include="Images\21.jpg" />
+    <Resource Include="Images\placeholder.jpg" />
+  </ItemGroup>
+
+</Project>
